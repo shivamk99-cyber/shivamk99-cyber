@@ -52,3 +52,79 @@ I enjoy building practical projects, exploring new technologies, and improving m
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+
+
+---
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>📊 AscentIQ</h3>
+
+A student-success dashboard prototype designed to organize academic information.
+
+<a href="https://github.com/shivamk99-cyber/AscentIQ">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🛒 My Shopping Cart</h3>
+
+A frontend shopping website featuring product browsing and cart functionality.
+
+<a href="https://github.com/shivamk99-cyber/My-shopping-Cart">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🤖 AI Google Search Web</h3>
+
+A web interface that lets users enter queries and open Google search results.
+
+<a href="https://github.com/shivamk99-cyber/ai-google-search-web">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🧮 SCC Calculator</h3>
+
+A calculator project built as part of practical development work.
+
+<a href="https://github.com/shivamk99-cyber/SCC_Calculator">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivamk99-cyber&show_icons=true&hide_border=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamk99-cyber&layout=compact&hide_border=true&bg_color=050816&title_color=22D3EE&text_color=FFFFFF" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=shivamk99-cyber&hide_border=true&background=050816&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=FFFFFF&dates=9CA3AF" />
+
+</div>
+
+
