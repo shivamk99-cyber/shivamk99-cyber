@@ -128,3 +128,9 @@ A calculator project built as part of practical development work.
 </div>
 
 
+
+---
+
+## 🐍 CONTRIBUTION ACTIVITY
+
+![Contribution Snake](https://raw.githubusercontent.com/shivamk99-cyber/shivamk99-cyber/output/github-contribution-grid-snake-dark.svg)
