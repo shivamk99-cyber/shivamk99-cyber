@@ -3,7 +3,6 @@
 
 ![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=750&height=50&lines=Building+projects%2C+one+commit+at+a+time;Exploring+Web+Development+%26+AI;Learning+DSA+and+Software+Engineering;Turning+ideas+into+working+projects)
 
-
 ---
 
 ## 👨‍💻 About Me
@@ -27,8 +26,6 @@ currently_learning:
 
 I enjoy building practical projects, exploring new technologies, and improving my problem-solving skills through consistent learning.
 
-
-
 ---
 
 ## 🛠️ Tech Stack & Tools
@@ -51,8 +48,6 @@ I enjoy building practical projects, exploring new technologies, and improving m
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-
 
 ---
 
@@ -110,7 +105,6 @@ A calculator project built as part of practical development work.
 </tr>
 </table>
 
-
 ---
 
 <h2 align="center">
@@ -119,23 +113,24 @@ A calculator project built as part of practical development work.
 
 <div align="center">
 
-<!-- Top Row: Stats + Top Languages -->
+<!-- GitHub Stats + Top Languages -->
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=shivamk99-cyber&show_icons=true&include_all_commits=true&count_private=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&border_color=22D3EE44&border_radius=12&rank_icon=github" alt="Shivam's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=shivamk99-cyber&show_icons=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&border_color=22D3EE44&border_radius=12&rank_icon=github" alt="Shivam's GitHub Stats" />
   &nbsp;
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamk99-cyber&layout=compact&langs_count=8&bg_color=050816&title_color=22D3EE&text_color=E2E8F0&border_color=22D3EE44&border_radius=12" alt="Top Languages" />
 </p>
 
-<!-- Middle Row: Streak Stats -->
+<!-- GitHub Streak -->
 <p align="center">
   <img width="78%" src="https://streak-stats.demolab.com?user=shivamk99-cyber&background=050816&border=22D3EE44&border_radius=12&stroke=1E293B&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
 </p>
 
-<!-- Bottom Row: Contribution Activity Graph -->
-
+<!-- Activity Graph - Original URL preserved -->
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shivamk99-cyber&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity Graph"/>
 </p>
+
+</div>
 
 ---
 
@@ -143,6 +138,7 @@ A calculator project built as part of practical development work.
 
 ![Contribution Snake](https://raw.githubusercontent.com/shivamk99-cyber/shivamk99-cyber/output/github-contribution-grid-snake-dark.svg)
 
+---
 
 ## 🌐 Connect With Me
 
@@ -153,12 +149,10 @@ A calculator project built as part of practical development work.
   <a href="https://github.com/shivamk99-cyber" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <a href="mailto: shivamk09926@gmail.com">
+  <a href="mailto:shivamk09926@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://www.instagram.com/shivam._.boss01/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
-
-
