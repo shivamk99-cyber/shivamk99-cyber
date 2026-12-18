@@ -113,22 +113,30 @@ A calculator project built as part of practical development work.
 
 ---
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=435&lines=%E2%9A%A1+GITHUB+ANALYTICS;%F0%9F%93%8A+LIVE+CODING+STATS" alt="GitHub Analytics" />
+</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivamk99-cyber&show_icons=true&hide_border=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github" />
+<!-- Top Row: Stats + Top Languages -->
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=shivamk99-cyber&show_icons=true&include_all_commits=true&count_private=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&border_color=22D3EE44&border_radius=12&rank_icon=github" alt="Shivam's GitHub Stats" />
+  &nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamk99-cyber&layout=compact&langs_count=8&bg_color=050816&title_color=22D3EE&text_color=E2E8F0&border_color=22D3EE44&border_radius=12" alt="Top Languages" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamk99-cyber&layout=compact&hide_border=true&bg_color=050816&title_color=22D3EE&text_color=FFFFFF" />
+<!-- Middle Row: Streak Stats -->
+<p align="center">
+  <img width="78%" src="https://streak-stats.demolab.com?user=shivamk99-cyber&background=050816&border=22D3EE44&border_radius=12&stroke=1E293B&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
+</p>
 
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=shivamk99-cyber&hide_border=true&background=050816&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=FFFFFF&dates=9CA3AF" />
+<!-- Bottom Row: Contribution Activity Graph -->
+<p align="center">
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamk99-cyber&bg_color=050816&color=22D3EE&line=A78BFA&point=22D3EE&area=true&area_color=A78BFA&hide_border=false&custom_title=Contribution%20Activity" alt="Activity Graph" />
+</p>
 
 </div>
-
-
-
 ---
 
 ## 🐍 CONTRIBUTION ACTIVITY
