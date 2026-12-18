@@ -132,11 +132,11 @@ A calculator project built as part of practical development work.
 </p>
 
 <!-- Bottom Row: Contribution Activity Graph -->
+
 <p align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamk99-cyber&bg_color=050816&color=22D3EE&line=A78BFA&point=22D3EE&area=true&area_color=A78BFA&hide_border=false&custom_title=Contribution%20Activity" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shivamk99-cyber&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity Graph"/>
 </p>
 
-</div>
 ---
 
 ## 🐍 CONTRIBUTION ACTIVITY
