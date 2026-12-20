@@ -34,7 +34,7 @@ I enjoy building practical projects, exploring new technologies, and improving m
 ## 🎓 My Learning Profile
 
 <p align="center">
-  <a href="(https://app.bytexl.ai/@shivamkumar_1770793166429)" target="_blank">
+  <a href="https://app.bytexl.ai/@shivamkumar_1770793166429" target="_blank">
     <img src="https://img.shields.io/badge/ByteXL-View%20My%20Profile-7C3AED?style=for-the-badge&logo=google-scholar&logoColor=white" alt="ByteXL Profile"/>
   </a>
 </p>
